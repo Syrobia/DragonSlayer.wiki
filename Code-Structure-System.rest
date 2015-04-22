@@ -1,0 +1,20 @@
+Welcome to the DragonSlayer wiki!
+
+Code Structure System:
+   Creating Classes:
+   public class main {
+     int s = 0;
+      public void getSomething(int a) {
+         b = a;
+      }
+    public static void main (String[] args) {
+      boolean z = true;
+       System.out.println("I like pie.");
+       if (z==true) {
+          int a = 1;
+          } else if (z==false) {
+                  int b = 1;
+             } else {
+                  return; }
+   }
+}

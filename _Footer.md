@@ -1,1 +1,0 @@
-to create the indented paragraph after each bullet, indent the first text-containing line after the bullet with 2 spaces. place a blank line before each horizontal rule, denoted by 3 asterisks in a row on a separate line 
